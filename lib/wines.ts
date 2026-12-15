@@ -116,6 +116,17 @@ export const wines = {
     productId: 2361,
     price: "$10.000",
   },
+  "lekka-blend-de-blancas": {
+    name: "Lekka Blend de Blancas",
+    origin: "Altos del Palmar · Colón, Entre Ríos",
+    blurb:
+      "Semillón y Chardonnay frente al Parque Nacional El Palmar: un blanco fresco, frutado y de río.",
+    image:
+      "https://rutadebarricas.com/wp-content/uploads/2026/06/Altos-del-Palmar-Lekka-Blend-de-Blancas.png",
+    url: "https://rutadebarricas.com/producto/lekka/",
+    productId: 2200,
+    price: "$17.000",
+  },
 } satisfies Record<string, Wine>;
 
 export type WineId = keyof typeof wines;
